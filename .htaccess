@@ -1,0 +1,13 @@
+# Eski WordPress adreslerini yeni sayfalara yönlendir
+RewriteEngine On
+RewriteRule ^kurumsal/?$ /kurumsal.html [R=301,L]
+RewriteRule ^referanslar/?$ /referanslar.html [R=301,L]
+RewriteRule ^iletisim/?$ /iletisim.html [R=301,L]
+ErrorDocument 404 /404.html
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
